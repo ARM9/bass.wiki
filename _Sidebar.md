@@ -4,4 +4,4 @@
 - Execution
 - Assembly
 - Functions
-- Supported Architecture
+- [Supported Architecture](https://github.com/ARM9/bass/wiki/Supported-Architecture)
