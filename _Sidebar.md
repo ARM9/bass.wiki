@@ -1,4 +1,4 @@
-- Terminal Usage
+- [Terminal Usage](https://github.com/ARM9/bass/wiki/Terminal-Usage)
 - Architecture
 - Tokenizing
 - Execution
