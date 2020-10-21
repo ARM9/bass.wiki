@@ -13,11 +13,11 @@
 | Neo Geo                        | apu        | `arch ng-apu`        |                 | Neo Geo APU (Audio Processing Unit)
 | Neo Geo                        | cpu        | `arch ng-cpu`        | Motorola 68000  | Neo Geo CPU (Central Processing Unit)
 | PC Engine                      | cpu        | `arch pce-cpu`       |                 | PC Engine CPU (Central Processing Unit)
-| SGI                            | msp        | `arch sgi-msp`       |                 | MSX Turbo R CPU (Central Processing Unit)
+| SGI                            | msp        | `arch sgi-msp`       |                 | 
 | Sega Master System             | cpu        | `arch sms-cpu`       | Zilog Z80       | Sega Master System CPU (Central Processing Unit)
 | Super Nintendo / Super Famicom | cpu        | `arch snes-cpu`      | 65c816 / 65816  | Super Nintendo / Super Famicom CPU (Central Processing Unit)
-| Super Nintendo / Super Famicom | cx4        | `arch snes-cx4`      |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
-| Super Nintendo / Super Famicom | gsu        | `arch snes-gsu`      |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
-| Super Nintendo / Super Famicom | necdsp     | `arch snes-necdsp`   |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
-| Super Nintendo / Super Famicom | smp        | `arch snes-smp`      |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
+| Super Nintendo / Super Famicom | cx4        | `arch snes-cx4`      |                 | 
+| Super Nintendo / Super Famicom | gsu        | `arch snes-gsu`      |                 | 
+| Super Nintendo / Super Famicom | necdsp     | `arch snes-necdsp`   |                 | 
+| Super Nintendo / Super Famicom | smp        | `arch snes-smp`      |                 | 
 | ZXS                            | cpu        | `arch zxs-cpu.arch`  |                 | 
