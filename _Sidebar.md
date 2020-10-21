@@ -1,1 +1,6 @@
-Documentation
+- Terminal Usage
+- Architecture
+- Tokenizing
+- Execution
+- Assembly
+- Functions
