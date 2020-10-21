@@ -3,6 +3,7 @@ Initially, each source file specified on the terminal is loaded in. For each sou
 
 
 **Names**
+
 Macros, defines, scopes, variables and constants must be in the following format:
 
 `[_A-Za-z][_A-Za-z0-9.]*`
@@ -10,6 +11,7 @@ Macros, defines, scopes, variables and constants must be in the following format
 
 
 **Numbers**
+
 Valid numbers must be in one of the following formats:
 
 | Type       | Format
@@ -32,6 +34,7 @@ Numbers may also use `'` as a digit separator. For example:
 
 
 **Strings**
+
 Strings are surrounded by double-quotes. They support the following escape sequences:
 
 | Character            | Escape Sequence
@@ -44,6 +47,7 @@ Strings are surrounded by double-quotes. They support the following escape seque
 
 
 **Characters**
+
 Characters are surrounded by single-quotes, and evaluate to integer values which can be used inside of expressions. They support the same escape sequences as strings.
 
 Note that characters are not escaped for block tokenization. That means you must use `'\b'` instead of `';'` to avoid splitting the character into two separate statements.
