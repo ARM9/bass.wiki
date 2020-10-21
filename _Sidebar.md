@@ -8,6 +8,7 @@
     - Variables and Constants
     - Labels
     - Anonymous Labels
+    - Macros
     - Scoping
     - Scoped Macros
     - Scoped Labels
