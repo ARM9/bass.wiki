@@ -20,4 +20,4 @@
 | Super Nintendo / Super Famicom | gsu        | `arch snes-gsu`      |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
 | Super Nintendo / Super Famicom | necdsp     | `arch snes-necdsp`   |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
 | Super Nintendo / Super Famicom | smp        | `arch snes-smp`      |                 | Super Nintendo / Super Famicom CPU (Central Processing Unit)
-| ZXS                            | cpu        | `arch zxs-cpu.arch   |                 | 
+| ZXS                            | cpu        | `arch zxs-cpu.arch`  |                 | 
