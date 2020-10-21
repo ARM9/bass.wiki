@@ -2,7 +2,7 @@
 - Getting Started
 - [Terminal Usage](https://github.com/ARM9/bass/wiki/Terminal-Usage)
 - [Architecture](https://github.com/ARM9/bass/wiki/Architecture)
-- Tokenizing
+- [Tokenizing](https://github.com/ARM9/bass/wiki/Tokenizing)
 - Execution
 - Assembly
 - Functions
