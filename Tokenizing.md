@@ -10,21 +10,18 @@ Macros, defines, scopes, variables and constants must be in the following format
 **Numbers**
 Valid numbers must be in one of the following formats:
 
-`[0-9]+       integer`
-
-`0b[01]+      binary`
-
-`0o[0-7]+     octal`
-
-`0x[0-9a-f]+  hex`
-
-`%[01]+       binary`
-
-`$[0-9a-f]+   hex`
+| Type       | Format
+| :--------- | :------------: 
+| integer    | `[0-9]+`
+| binary     | `0b[01]+`
+| octal      | `0o[0-7]+`
+| hex        | `0x[0-9a-f]+`
+| binary     | `%[01]+`
+| hex        | `$[0-9a-f]+`
 
 Numbers may be prefixed with `-` or `+` if desired.
 
-Numbers may also use ' as a digit separator. For example:
+Numbers may also use `'` as a digit separator. For example:
 
 `123'456'789  //same as 123456789`
 
@@ -34,15 +31,13 @@ Numbers may also use ' as a digit separator. For example:
 **Strings**
 Strings are surrounded by double-quotes. They support the following escape sequences:
 
-`\\ = backslash (\)`
-
-`\s = single-quote (')`
-
-`\d = double-quote (")`
-
-`\b = block separator (;)`
-
-`\n = line feed`
+| Character            | Escape Sequence
+| :------------------- | :--------------:
+| backslash `\`        |  `\\`
+| single-quote `'`     | `\s`
+| double-quote `"`     | `\d`
+| block-separator `;`  | `\b`
+| line-feed `'`        | `\n`
 
 **Characters**
 Characters are surrounded by single-quotes, and evaluate to integer values which can be used inside of expressions. They support the same escape sequences as strings.
