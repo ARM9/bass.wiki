@@ -4,3 +4,4 @@
 - Execution
 - Assembly
 - Functions
+- Supported Architecture
