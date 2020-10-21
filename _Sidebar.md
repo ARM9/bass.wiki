@@ -1,5 +1,5 @@
 - [Terminal Usage](https://github.com/ARM9/bass/wiki/Terminal-Usage)
-- Architecture
+- [Architecture](https://github.com/ARM9/bass/wiki/Architecture)
 - Tokenizing
 - Execution
 - Assembly
