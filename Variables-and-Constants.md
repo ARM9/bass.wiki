@@ -15,13 +15,14 @@ constant y(64)
 
 The way bass treats numeric literals when an instruction can take several different operand sizes is to:
 
- - Assemble a 4 digit hexadecimal number ($0001) to 2 bytes (01 00, little endian), regardless of the magnitude of the number.
- - Assemble a 16 digit binary number (%0000000000000001) to 2 bytes (01 00), regardless of the magnitude of the number.
+ - Assemble a 4 digit hexadecimal number (`001`) to 2 bytes (`01 00`, little endian), regardless of the magnitude of the number.
+ - Assemble a 16 digit binary number (`%0000000000000001`) to 2 bytes (`01 00`), regardless of the magnitude of the number.
  - Assemble a base 10 number into the largest operand size.
 
 Constants are converted to 64 bit integers internally by the assembler. This generally results in constants being used as operands expanding to the largest available size.
 Defines expand to their assigned value, verbatim.
-TODO this may actually be accidental, alluded by the fact that table order gives operand sizes their "priority".
+
+_TODO this may actually be accidental, alluded by the fact that table order gives operand sizes their "priority"._
 
 Example
 
