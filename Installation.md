@@ -1,8 +1,8 @@
 **Windows**
 
-Install MSYS2/Cygwin: [https://www.msys2.org/#installation](https://www.msys2.org/#installation)
+Install _MSYS2/Cygwin_: [https://www.msys2.org/#installation](https://www.msys2.org/#installation)
 
-Open MSYS2/Cygwin and execute following commands:
+Open _MSYS2/Cygwin_ and execute following commands:
 
 ```
 pacman -S make coreutils
