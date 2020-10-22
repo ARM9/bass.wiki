@@ -12,7 +12,7 @@
     - [Labels](https://github.com/ARM9/bass/wiki/Labels)
     - [Anonymous Labels](https://github.com/ARM9/bass/wiki/Anonymous-Labels)
     - [Scoping](https://github.com/ARM9/bass/wiki/Scoping)
-    - Scoped Macros
+    - [Scoped Macros](https://github.com/ARM9/bass/wiki/Scoped-Macros)
     - Scoped Labels
     - Unscoped Blocks
     - Include File
