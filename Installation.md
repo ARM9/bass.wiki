@@ -1,6 +1,8 @@
 **Windows**
 
-Install _MSYS2/Cygwin_: [https://www.msys2.org/#installation](https://www.msys2.org/#installation)
+Install _MSYS2/Cygwin_:
+
+[https://www.msys2.org/#installation](https://www.msys2.org/#installation)
 
 Open _MSYS2/Cygwin_ and execute following commands:
 
