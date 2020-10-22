@@ -23,8 +23,8 @@
     - [Push/Pull Variables](https://github.com/ARM9/bass/wiki/Push-Pull-Variables)
     - [Fill Bytes](https://github.com/ARM9/bass/wiki/Fill-Bytes)
     - [Map Characters](https://github.com/ARM9/bass/wiki/Map-Characters)
-    - Insert Binary File
-    - Insert Binary Data
+    - [Insert Binary File](https://github.com/ARM9/bass/wiki/Insert-Binary-File)
+    - [Insert Binary Data](https://github.com/ARM9/bass/wiki/Insert-Binary-Data)
     - Insert Binary Float
     - Terminal Print
 - [Functions](https://github.com/ARM9/bass/wiki/Functions)
