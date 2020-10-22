@@ -28,4 +28,8 @@
     - Insert Binary Float
     - Terminal Print
 - [Functions](https://github.com/ARM9/bass/wiki/Functions)
+    - origin()
+    - base()
+    - pc()
+    - putchar()
 - [Supported Architecture](https://github.com/ARM9/bass/wiki/Supported-Architecture)
