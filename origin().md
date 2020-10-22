@@ -1,1 +1,3 @@
-| `origin()` | Returns the current origin.
+`origin()`
+
+Returns the current origin.
