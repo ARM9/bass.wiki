@@ -26,7 +26,8 @@ _TODO this may actually be accidental, alluded by the fact that table order give
 
 Example
 
-```constant x($80)
+```
+constant x($80)
 lda x  // af 80 00 00
 lda #x // a9 80 00
 
