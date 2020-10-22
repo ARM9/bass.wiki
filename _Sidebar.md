@@ -7,7 +7,7 @@
     - [Defines](https://github.com/ARM9/bass/wiki/Defines)
     - [Macros](https://github.com/ARM9/bass/wiki/Macros)
     - [Conditional Expressions](https://github.com/ARM9/bass/wiki/Conditional-Expressions)
-- Assembly
+- [Assembly](https://github.com/ARM9/bass/wiki/Assembly)
     - Variables and Constants
     - Labels
     - Anonymous Labels
