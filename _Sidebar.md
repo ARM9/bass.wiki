@@ -4,8 +4,8 @@
 - [Architecture](https://github.com/ARM9/bass/wiki/Architecture)
 - [Tokenizing](https://github.com/ARM9/bass/wiki/Tokenizing)
 - [Execution](https://github.com/ARM9/bass/wiki/Execution)
-    - Macros
     - Defines
+    - Macros
     - Conditional Expressions
 - Assembly
     - Variables and Constants
