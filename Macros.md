@@ -21,12 +21,18 @@ test(1+2, 1+2, 1+2, 1+2)  //{a} = 1+2, {b} = 3, c = 3, {d} = 1+2
 
 
 **Invocation Counter**
+
 Because expanded macros are passed directly to the assembler, a macro with a label name cannot be expanded twice in the same scope, or the label name will be declared twice, resulting in an error. The special token {#} can be used in a label name, where it will be substituted with a numeric value that increments every time a macro is invoked.
 
-Invocation
+
+**Invocation**
+
 Macros can be invoked with the syntax: macroName(parameter, parameter, ...). If a macro is not matched, there is no error, the literal macroName(...) will be passed along to the assembly phase. Note that macros cannot appear inside expressions: the macro invocation must be the entire statement.
 
-Stack
+
+
+**Stack**
+
 Every time a macro is invoked, a new object stack is created, which will supercede all previous stacks. All macro arguments, as well as any objects declared inside of said macro, are appended to the new stack. When the macro completes execution, said stack is destroyed, and said objects are lost. Note that this does not apply to constants, which must always be placed in the global scope to support forward-declarations.
 
 It is however possible to access the global define scope by prefixing object creation with the global keyword, for example:
