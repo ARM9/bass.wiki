@@ -3,7 +3,10 @@
 - [Terminal Usage](https://github.com/ARM9/bass/wiki/Terminal-Usage)
 - [Architecture](https://github.com/ARM9/bass/wiki/Architecture)
 - [Tokenizing](https://github.com/ARM9/bass/wiki/Tokenizing)
-- Execution
+- [Execution](https://github.com/ARM9/bass/wiki/Execution)
+    - Macros
+    - Defines
+    - Conditional Expressions
 - Assembly
     - Variables and Constants
     - Labels
