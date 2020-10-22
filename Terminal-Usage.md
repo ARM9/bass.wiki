@@ -12,3 +12,4 @@
 | `-strict        `   | will abort the assembly process on warnings.
 | `-create        `   | will overwrite the target file, if it exists. The default mode is to modify (patch) the target file.
 | `-benchmark     `   | will display the time required to assemble the source.
+| `-sym file      `   | create a symbol file.
