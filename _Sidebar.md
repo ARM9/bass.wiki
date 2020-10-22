@@ -22,7 +22,7 @@
     - [Base Offset](https://github.com/ARM9/bass/wiki/Base-Offset)
     - [Push/Pull Variables](https://github.com/ARM9/bass/wiki/Push-Pull-Variables)
     - [Fill Bytes](https://github.com/ARM9/bass/wiki/Fill-Bytes)
-    - Map Characters
+    - [Map Characters](https://github.com/ARM9/bass/wiki/Map-Characters)
     - Insert Binary File
     - Insert Binary Data
     - Insert Binary Float
