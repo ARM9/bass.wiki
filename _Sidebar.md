@@ -11,7 +11,7 @@
     - [Variables and Constants](https://github.com/ARM9/bass/wiki/Variables-and-Constants)
     - [Labels](https://github.com/ARM9/bass/wiki/Labels)
     - [Anonymous Labels](https://github.com/ARM9/bass/wiki/Anonymous-Labels)
-    - Scoping
+    - [Scoping](https://github.com/ARM9/bass/wiki/Scoping)
     - Scoped Macros
     - Scoped Labels
     - Unscoped Blocks
