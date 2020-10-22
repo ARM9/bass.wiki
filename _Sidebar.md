@@ -13,8 +13,8 @@
     - [Anonymous Labels](https://github.com/ARM9/bass/wiki/Anonymous-Labels)
     - [Scoping](https://github.com/ARM9/bass/wiki/Scoping)
     - [Scoped Macros](https://github.com/ARM9/bass/wiki/Scoped-Macros)
-    - Scoped Labels
-    - Unscoped Blocks
+    - [Scoped Labels](https://github.com/ARM9/bass/wiki/Scoped-Labels)
+    - [Unscoped Blocks](https://github.com/ARM9/bass/wiki/Unescoped-Blocks)
     - Include File
     - Output File
     - Endian Select
