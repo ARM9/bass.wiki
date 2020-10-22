@@ -8,7 +8,7 @@
     - [Macros](https://github.com/ARM9/bass/wiki/Macros)
     - [Conditional Expressions](https://github.com/ARM9/bass/wiki/Conditional-Expressions)
 - [Assembly](https://github.com/ARM9/bass/wiki/Assembly)
-    - Variables and Constants
+    - [Variables and Constants](https://github.com/ARM9/bass/wiki/Variables-and-Constants)
     - Labels
     - Anonymous Labels
     - Scoping
