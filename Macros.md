@@ -4,7 +4,8 @@ By default, macro parameters are simply the names of the values, and are passed 
 
 Example:
 
-```macro seek(offset) {
+```
+macro seek(offset) {
   origin {offset} & 0x3fffff
   base 0xc00000 | {offset}
 }
