@@ -27,5 +27,5 @@
     - Insert Binary Data
     - Insert Binary Float
     - Terminal Print
-- Functions
+- [Functions](https://github.com/ARM9/bass/wiki/Functions)
 - [Supported Architecture](https://github.com/ARM9/bass/wiki/Supported-Architecture)
