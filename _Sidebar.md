@@ -17,6 +17,7 @@
     - [Unscoped Blocks](https://github.com/ARM9/bass/wiki/Unescoped-Blocks)
     - [Include File](https://github.com/ARM9/bass/wiki/Include-File)
     - [Output File](https://github.com/ARM9/bass/wiki/Output-File)
+    - [Architecture Select](https://github.com/ARM9/bass/wiki/Architecture-Select)
     - [Endian Select](https://github.com/ARM9/bass/wiki/Endian-Select)
     - [Seek Offset](https://github.com/ARM9/bass/wiki/Seek-Offset)
     - [Base Offset](https://github.com/ARM9/bass/wiki/Base-Offset)
