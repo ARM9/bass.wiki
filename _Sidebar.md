@@ -19,8 +19,8 @@
     - [Output File](https://github.com/ARM9/bass/wiki/Output-File)
     - [Endian Select](https://github.com/ARM9/bass/wiki/Endian-Select)
     - [Seek Offset](https://github.com/ARM9/bass/wiki/Seek-Offset)
-    - Base Offset
-    - Push/Pull Variables
+    - [Base Offset](https://github.com/ARM9/bass/wiki/Base-Offset)
+    - [Push/Pull Variables](https://github.com/ARM9/bass/wiki/Push-Pull-Variables)
     - Fill Bytes
     - Map Characters
     - Insert Binary File
