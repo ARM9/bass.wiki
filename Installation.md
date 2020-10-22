@@ -1,6 +1,6 @@
 **Windows**
 
-Install MSYS2: [https://www.msys2.org/#installation](https://www.msys2.org/#installation)
+Install MSYS2/Cygwin: [https://www.msys2.org/#installation](https://www.msys2.org/#installation)
 
 ```
 pacman -S make coreutils
