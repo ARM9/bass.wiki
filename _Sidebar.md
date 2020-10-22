@@ -4,7 +4,7 @@
 - [Architecture](https://github.com/ARM9/bass/wiki/Architecture)
 - [Tokenizing](https://github.com/ARM9/bass/wiki/Tokenizing)
 - [Execution](https://github.com/ARM9/bass/wiki/Execution)
-    - Defines
+    - [Defines](https://github.com/ARM9/bass/wiki/Defines)
     - Macros
     - Conditional Expressions
 - Assembly
