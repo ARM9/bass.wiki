@@ -15,9 +15,9 @@
     - [Scoped Macros](https://github.com/ARM9/bass/wiki/Scoped-Macros)
     - [Scoped Labels](https://github.com/ARM9/bass/wiki/Scoped-Labels)
     - [Unscoped Blocks](https://github.com/ARM9/bass/wiki/Unescoped-Blocks)
-    - Include File
-    - Output File
-    - Endian Select
+    - [Include File](https://github.com/ARM9/bass/wiki/Include-File)
+    - [Output File](https://github.com/ARM9/bass/wiki/Output-File)
+    - [Endian Select](https://github.com/ARM9/bass/wiki/Endian-Select)
     - Seek Offset
     - Base Offset
     - Push/Pull Variables
