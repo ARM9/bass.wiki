@@ -6,7 +6,7 @@
 - [Execution](https://github.com/ARM9/bass/wiki/Execution)
     - [Defines](https://github.com/ARM9/bass/wiki/Defines)
     - [Macros](https://github.com/ARM9/bass/wiki/Macros)
-    - Conditional Expressions
+    - [Conditional Expressions](https://github.com/ARM9/bass/wiki/Conditional-Expressions)
 - Assembly
     - Variables and Constants
     - Labels
