@@ -5,7 +5,7 @@
 - [Tokenizing](https://github.com/ARM9/bass/wiki/Tokenizing)
 - [Execution](https://github.com/ARM9/bass/wiki/Execution)
     - [Defines](https://github.com/ARM9/bass/wiki/Defines)
-    - Macros
+    - [Macros](https://github.com/ARM9/bass/wiki/Macros)
     - Conditional Expressions
 - Assembly
     - Variables and Constants
