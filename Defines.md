@@ -33,4 +33,4 @@ It is possible to test if a define has been declared or not by using this specia
 
 `}`
 
-`{defined name}` is substituted with either 1 (if a define by the given name exists) or 0 (if it does not.)
+`{defined name}` is substituted with either **1** (if a define by the given name exists) or **0** (if it does not.)
