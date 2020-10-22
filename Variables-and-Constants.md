@@ -15,7 +15,7 @@ constant y(64)
 
 The way bass treats numeric literals when an instruction can take several different operand sizes is to:
 
- - Assemble a 4 digit hexadecimal number (`001`) to 2 bytes (`01 00`, little endian), regardless of the magnitude of the number.
+ - Assemble a 4 digit hexadecimal number (`$0001`) to 2 bytes (`01 00`, little endian), regardless of the magnitude of the number.
  - Assemble a 16 digit binary number (`%0000000000000001`) to 2 bytes (`01 00`), regardless of the magnitude of the number.
  - Assemble a base 10 number into the largest operand size.
 
