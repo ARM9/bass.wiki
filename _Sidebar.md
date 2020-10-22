@@ -1,4 +1,4 @@
-- Installation
+- [Installation](https://github.com/ARM9/bass/wiki/Installation)
 - Getting Started
 - [Terminal Usage](https://github.com/ARM9/bass/wiki/Terminal-Usage)
 - [Architecture](https://github.com/ARM9/bass/wiki/Architecture)
