@@ -26,7 +26,7 @@
     - [Insert Binary File](https://github.com/ARM9/bass/wiki/Insert-Binary-File)
     - [Insert Binary Data](https://github.com/ARM9/bass/wiki/Insert-Binary-Data)
     - [Insert Binary Float](https://github.com/ARM9/bass/wiki/Insert-Binary-Float)
-    - Terminal Print
+    - [Terminal Print](https://github.com/ARM9/bass/wiki/Terminal-Print)
 - [Functions](https://github.com/ARM9/bass/wiki/Functions)
     - origin()
     - base()
