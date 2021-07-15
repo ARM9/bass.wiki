@@ -4,7 +4,7 @@ On this page we list upcomming tasks, features and topics about the projects dev
 Each Item can (and should) be commented by different developers. 
 
 ## Sample bucket one (rejected)
-* I dont think that wie need this - tharo
+* I don't think that we need this - tharo
 * I second this - someone else
 
 ## Sample bucket two (v18)
@@ -18,6 +18,9 @@ Each Item can (and should) be commented by different developers.
 
 ## Rework doku
 * Currently we have the `bass.html` files and the wiki pages with almost identical content. The wiki can be considered as outdated. The html file is technical and incomplete as soon as it comes to architectures. In v17 it also lacks details about 'functions' and some other 'features'. I would like to start an more user friendly doc using markdown files inside of the repro. Like having a 3th root directory called "docs". The original html file however should remain untouched. Im nostalgic about it :/ - tharo
+
+## Fix and close all Issues
+* Allready started that. But some of them should be taken care of later before we release again - tharo
 
 # Features
 
