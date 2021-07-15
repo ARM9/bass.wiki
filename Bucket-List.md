@@ -10,7 +10,7 @@ Each Item can (and should) be commented by different developers.
 ## Sample bucket two (v18)
 * Show must go on - tharo
 * **subfeature** that we should do
-* **subfeature 2** ✅ that allready had been done in devel
+* ✅ **subfeature 2** that allready had been done in devel
 
 
 ***
