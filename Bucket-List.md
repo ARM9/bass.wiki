@@ -27,9 +27,10 @@ Each Item can (and should) be commented by different developers.
 # Features
 
 ## Port kroms architecture files 🔥
-* The repro had been stuck on v14 for four years now. I think it's time to migrate nears last version and port all our architecture files. I suggest this for the v18 release - tharo
+* ✅ The repro had been stuck on v14 for four years now. I think it's time to migrate nears last version and port all our architecture files. I suggest this for the v18 release - tharo
 * ✅ **return of arch as valid alias for architecture** - We will need to decide if we prefer short terms or long terms. Or both. For now I re-insert `arch` to increase compatiblity rasons - tharo
-* ✅ **include** I will add an `include <file>` statement for architecture files. The old arch files had couple of include like features in them. And I think they make sense - tharo
+* ✅ **include** I will add an `#include <file>` statement for architecture files. The old arch files had couple of include like features in them. And I think they make sense - tharo
+* ✅ **arch files** The arch files had changed in a way that each command that is not meant to be an assembly description have to start with `#`. All existing commands `#endian`, `#include` and `#directive` had been altered. 
 
 ## Float values
 * I heard thats still missing. It might make sense to add it soon since some of the architectures make not that much sense without having float values available. It _should_ be possible without changing our syntax too much - tharo
@@ -47,7 +48,7 @@ Each Item can (and should) be commented by different developers.
 
 # Util
 ## Testfiles
-* We could need testfiles for each architecture in source an bin to ensure that or main feature, the assembly, will always remain intact - tharo
+* ✅ We could need testfiles for each architecture in source an bin to ensure that or main feature, the assembly, will always remain intact - tharo
 
 ## Syntax Highlighting
 * maybe someone would do this - tharo
