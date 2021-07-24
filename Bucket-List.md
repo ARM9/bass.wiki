@@ -35,6 +35,9 @@ Each Item can (and should) be commented by different developers.
 ## Float values
 * I heard thats still missing. It might make sense to add it soon since some of the architectures make not that much sense without having float values available. It _should_ be possible without changing our syntax too much - tharo
 
+## No shared Namespaces
+* `macros`, `defines`, `evaluation` `variables` and `arrays` are not sharing the same namespaces. In other words: the define `x` is not the same as the evaluation `x`. This is an VERY error prone 'feature'. But we need to expect that of course some users use it. I would recommend that we add a feature that forbits this behaviour when `strict` mode is active - tharo
+
 # From Forks
 
 ## New architecture statements
