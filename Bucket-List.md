@@ -24,6 +24,9 @@ Each Item can (and should) be commented by different developers.
 ## Fix and close all Issues
 * Allready started that. But some of them should be taken care of later before we release again - tharo
 
+## Clean up or Delete Wiki
+* Atm its a mess. I would like to kill the github wiki and only fill it with infomations like about troubleshooting and project planing. The manual itself should remain in the sources - tharo
+
 # Features
 
 ## Port kroms architecture files 🔥
