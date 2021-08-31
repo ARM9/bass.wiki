@@ -1,1 +1,0 @@
-Execution acts much like a scripting language. Statements are evaluated and a control flow (stack) is maintained.
