@@ -1,5 +1,3 @@
-Welcome to the bass wiki!
+Our Wiki pages are used for planing only.
 
-Hopefully this has been informative. The best way to learn is through practice, so please do experiment and see what you can come up with!
-
-Thank you for using bass!
+Doc's can be found at [doc/index.md](https://github.com/ARM9/bass/blob/master/doc/index.md).
