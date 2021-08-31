@@ -13,7 +13,7 @@ Each Item can (and should) be commented by different developers.
 * ✅ **subfeature 2** that allready had been done in devel
 
 
-#v18
+# v18
 ## Project
 ### Work on new release
 * I would like to offer binary downloads. Also I would like to call the next release v18 or even 1.18 - anything but not v17 just to keep it original - tharo
