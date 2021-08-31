@@ -1,3 +1,18 @@
+# Intro
+On this page we list upcomming tasks, features and topics about the projects development.
+
+Each Item can (and should) be commented by different developers. 
+
+## Sample bucket one (rejected)
+* I don't think that we need this - tharo
+* I second this - someone else
+
+## Sample bucket two (v18)
+* Show must go on - tharo
+* **subfeature** that we should do
+* ✅ **subfeature 2** that allready had been done in devel
+
+
 #v18
 ## Project
 ### Work on new release
