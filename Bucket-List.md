@@ -49,7 +49,7 @@ Each Item can (and should) be commented by different developers.
 ## From Forks
 
 ### New architecture statements
-*☐  Some of our current forks add more architecture statements. `basstess` for example has relative offset calculation, witch is needed by x86 architectures. We should consider adding them - tharo
+* ☐  Some of our current forks add more architecture statements. `basstess` for example has relative offset calculation, witch is needed by x86 architectures. We should consider adding them - tharo
 
 ### Full nested namespaces
 * ☐ Currently bass only supports tree namespace scopes but it's not possible to access them by inerhinting your parent namespaces, just as users and logic would expect it. That had been changed on `basstess` with the result, that it allows a complete more basic like design for libs. So I would like to add it - tharo
