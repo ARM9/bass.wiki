@@ -15,6 +15,38 @@ Each Item can (and should) be commented by different developers.
 
 # v19
 ## Project 
+* We need at least one Tutorial how to make an (hopefully cool) hello world with bass - tharo
+* It would be great if we would have an tutorial how to add an architecture. I would like pokemon mini. - tharo
+* Its unrealistic, but not having this two tutorials but also have them as youtube video's would be amaaazing. But we should def. cooperate with other you or vtubers on that one. - tharo
+* Lower expectations - tharo
+* Better tests env. - tharo
+
+## Features
+In v19 I dont want to focus on new features but on reworking some given features that, visible or not, will have an huge impact to bass itself
+
+### New scanner
+* Our row based scanner came to a point that it's a burden on multiple points. We will jump to an token based scanner instead whitch would lead into all of the following features - tharo
+
+### Better Error Messages
+* nuff said - tharo
+
+### Unify Blocks and Scopes
+* At the moment Blocks are just an visual mark without any feature. Then each block will be it's own scope. With named scopes on namespaces and macros, and innerhinting anonymous scopes.
+
+### Parent scopes
+* If a scope dont find something, we will look on its parent scope. global and parent will become obsolete - tharo
+
+### Float support reintegration
+* At some point we lost our floating point support. It will be reintegrated :/ - tharo
+
+### Unicode Support 
+* Needs to be investigated - tharo
+
+### macro 'functions'
+* We should be able to return macro values from macros. In other words: Having real functions. - tharo
+
+### Lazy keywords
+* const, var, def and fun. Many people requested shorter keywords and there is no real reason to deny them while keeping the old. The new scanner would make them possible - tharo
 
 
 # v18
