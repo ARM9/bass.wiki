@@ -13,19 +13,23 @@ Each Item can (and should) be commented by different developers.
 * ✅ **subfeature 2** that allready had been done in devel
 
 
-# v18
+#v19
+## Project 
+
+
+#v18
 ## Project
 ### Work on new release
-* I would like to offer binary downloads. Also I would like to call the next release v18 or even 1.18 - anything but not v17 just to keep it original - tharo
+* ✅ I would like to offer binary downloads. Also I would like to call the next release v18 or even 1.18 - anything but not v17 just to keep it original - tharo
 
 ### Rework doku
-* Currently we have the `bass.html` files and the wiki pages with almost identical content. The wiki can be considered as outdated. The html file is technical and incomplete as soon as it comes to architectures. In v17 it also lacks details about 'functions' and some other 'features'. I would like to start an more user friendly doc using markdown files inside of the repro. Like having a 3th root directory called "docs". The original html file however should remain untouched. Im nostalgic about it :/ - tharo
+* ✅ Currently we have the `bass.html` files and the wiki pages with almost identical content. The wiki can be considered as outdated. The html file is technical and incomplete as soon as it comes to architectures. In v17 it also lacks details about 'functions' and some other 'features'. I would like to start an more user friendly doc using markdown files inside of the repro. Like having a 3th root directory called "docs". The original html file however should remain untouched. Im nostalgic about it :/ - tharo
 
 ### Fix and close all Issues
-* Allready started that. But some of them should be taken care of later before we release again - tharo
+* ☐ Allready started that. But some of them should be taken care of later before we release again - tharo
 
 ### Clean up or Delete Wiki
-* Atm its a mess. I would like to kill the github wiki and only fill it with infomations like about troubleshooting and project planing. The manual itself should remain in the sources - tharo
+* ✅ Atm its a mess. I would like to kill the github wiki and only fill it with infomations like about troubleshooting and project planing. The manual itself should remain in the sources - tharo
 
 ## Features
 
@@ -37,21 +41,19 @@ Each Item can (and should) be commented by different developers.
 * ✅ add `exit` command for better debugging of huge bin files - tharo
 
 ### Float values
-* I heard thats still missing. It might make sense to add it soon since some of the architectures make not that much sense without having float values available. It _should_ be possible without changing our syntax too much - tharo
+* ☐ I heard thats still missing. It might make sense to add it soon since some of the architectures make not that much sense without having float values available. It _should_ be possible without changing our syntax too much - tharo
 
 ### No shared Namespaces
-* Variables and constants are not sharing the same namespaces. In other words: the define `x` is not the same as the evaluation `x`. This is an VERY error prone 'feature'. But we need to expect that of course some users use it. I would recommend that we add a feature that forbits this behaviour when `strict` mode is active - tharo
+* ☐ Variables and constants are not sharing the same namespaces. In other words: the define `x` is not the same as the evaluation `x`. This is an VERY error prone 'feature'. But we need to expect that of course some users use it. I would recommend that we add a feature that forbits this behaviour when `strict` mode is active - tharo
 
 ## From Forks
 
 ### New architecture statements
-* Some of our current forks add more architecture statements. `basstess` for example has relative offset calculation, witch is needed by x86 architectures. We should consider adding them - tharo
+*☐  Some of our current forks add more architecture statements. `basstess` for example has relative offset calculation, witch is needed by x86 architectures. We should consider adding them - tharo
 
 ### Full nested namespaces
-* Currently bass only supports tree namespace scopes but it's not possible to access them by inerhinting your parent namespaces, just as users and logic would expect it. That had been changed on `basstess` with the result, that it allows a complete more basic like design for libs. So I would like to add it - tharo
+* ☐ Currently bass only supports tree namespace scopes but it's not possible to access them by inerhinting your parent namespaces, just as users and logic would expect it. That had been changed on `basstess` with the result, that it allows a complete more basic like design for libs. So I would like to add it - tharo
 
-### Overloading in architecture files
-* Its not possible to overload keywords in our architecture files. Bass would always just look at the first match. We should change this behaviour to try and error. Means that after failing on the first match, bass also will look for another one and use the first that has valid arguments. - tharo
 
 ## Util
 ### Testfiles
