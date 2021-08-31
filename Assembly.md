@@ -1,1 +1,0 @@
-Any statements that fall through the execute phase are passed into the assembly phase.
