@@ -25,7 +25,7 @@ Each Item can (and should) be commented by different developers.
 In v19 I dont want to focus on new features but on reworking some given features that, visible or not, will have an huge impact to bass itself
 
 ### New scanner
-* Our row based scanner came to a point that it's a burden on multiple points. We will jump to an token based scanner instead whitch would lead into all of the following features - tharo
+* Our row based scanner came to a point that it's a burden on multiple points. We will jump to an token based scanner instead which would lead into all of the following features - tharo
 
 ### Better Error Messages
 * nuff said - tharo
