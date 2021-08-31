@@ -15,7 +15,7 @@ Each Item can (and should) be commented by different developers.
 
 # v19
 ## Project 
-* We need at least one Tutorial how to make an (hopefully cool) hello world with bass - tharo
+* We need at least one Tutorial how to make an (hopefully cool) mini-game with bass - tharo
 * It would be great if we would have an tutorial how to add an architecture. I would like pokemon mini. - tharo
 * Its unrealistic, but not having this two tutorials but also have them as youtube video's would be amaaazing. But we should def. cooperate with other you or vtubers on that one. - tharo
 * Lower expectations - tharo
